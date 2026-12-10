@@ -12,6 +12,8 @@ An interactive meme ecosystem on Robinhood Chain, built around one very good dog
 ## Recent development
 
 <!-- devlog:start -->
+- **HOODOGE Website — Design** · 2026-12-10  
+  The home page now wears the site's light colours around the tree house, on phones too.
 - **HOODOGE Website — Home** · 2026-12-10  
   Hoodoge's live tree house is now the first screen of the website, under a simpler header.
 - **Pray for Chart — Interface** · 2026-11-16  
@@ -20,8 +22,6 @@ An interactive meme ecosystem on Robinhood Chain, built around one very good dog
   You can now pick your position before entering, and a signed-in character keeps its nickname and hat on every device.
 - **Pray for Chart — Launch** · 2026-11-16  
   A shared 3D hall where investors from around the world gather to watch the charts together is now open.
-- **HOODOGE Website — Treats** · 2026-11-13  
-  Daily treats now go to HOODOGE NFT holders, automatically and with no sign-in.
 
 <sub>Full log: [hoodoge-devlog](https://github.com/hoodoge/hoodoge-devlog)</sub>
 <!-- devlog:end -->
