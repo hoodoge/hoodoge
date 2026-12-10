@@ -12,6 +12,8 @@ An interactive meme ecosystem on Robinhood Chain, built around one very good dog
 ## Recent development
 
 <!-- devlog:start -->
+- **HOODOGE Website — Home** · 2026-12-10  
+  Hoodoge's live tree house is now the first screen of the website, under a simpler header.
 - **Pray for Chart — Interface** · 2026-11-16  
   Cleaner chart wall and an easier-to-read controls hint.
 - **Pray for Chart — Entry** · 2026-11-16  
@@ -20,8 +22,6 @@ An interactive meme ecosystem on Robinhood Chain, built around one very good dog
   A shared 3D hall where investors from around the world gather to watch the charts together is now open.
 - **HOODOGE Website — Treats** · 2026-11-13  
   Daily treats now go to HOODOGE NFT holders, automatically and with no sign-in.
-- **Sherwood Outlaw — release** · 2026-10-25  
-  Swift is out: the fourth outlaw, a sky fighter, joins the Shop for Sherwood Club members.
 
 <sub>Full log: [hoodoge-devlog](https://github.com/hoodoge/hoodoge-devlog)</sub>
 <!-- devlog:end -->
